@@ -1,11 +1,9 @@
 'use client';
 
 import React from 'react';
-import { Card, CardContent } from "@/components/ui/card";
-import Image from "next/image";
-import { ShoppingCart, Search } from 'lucide-react';
-import Link from 'next/link';
 import { Spinner } from '../Spinner/Spinner';
+import Link from 'next/link';
+import ProductCard from '../ProductCard/ProductCard';
 
 const Trending = () => {
   const [isLoading, setIsLoading] = React.useState(true);
@@ -18,7 +16,7 @@ const Trending = () => {
     { id: 6, name: 'Running shoes for men', price: 1999, imageUrl: '/images/item_6.jpg' },
   ];
 
-  const [trendingProducts, setTrendingProducts] = React.useState(
+  const [ProductsList, setProductsList] = React.useState(
     products.map((product) => ({ ...product, showIcons: false }))
   );
 
@@ -44,42 +42,13 @@ const Trending = () => {
             <Link href="#" className="text-gray-600 hover:text-gray-800">Sale Products</Link>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {trendingProducts.map((product) => (
-              <Card
+            {ProductsList.map((product) => (
+              <ProductCard
                 key={product.id}
-                className="relative overflow-hidden group"
-                onClick={() => {
-                  setTrendingProducts(
-                    trendingProducts.map((p) =>
-                      p.id === product.id ? { ...p, showIcons: !p.showIcons } : p
-                    )
-                  );
-                }}
-              >
-                <CardContent className="p-2">
-                  <div className="relative">
-                    <Image
-                      src={product.imageUrl}
-                      alt={product.name}
-                      width={600}
-                      height={700}
-                      className="object-cover rounded-md"
-                    />
-                    <div className={`absolute inset-0 bg-black ${product.showIcons ? 'opacity-40' : 'opacity-0'} transition-opacity duration-300 flex items-center justify-center space-x-4`}>
-                      <Link href="#" className="text-white hover:text-gray-300">
-                        <ShoppingCart className="h-6 w-6" />
-                      </Link>
-                      <Link href="#" className="text-white hover:text-gray-300">
-                        <Search className="h-6 w-6" />
-                      </Link>
-                    </div>
-                  </div>
-                  <div className="mt-2">
-                    <p className="text-sm">{product.name}</p>
-                    <p className="text-sm font-semibold">${product.price}</p>
-                  </div>
-                </CardContent>
-              </Card>
+                product={product}
+                setProductsList={setProductsList}
+                ProductsList={ProductsList}
+              />
             ))}
           </div>
         </div>

@@ -1,3 +1,6 @@
+import AllProductSection from "@/components/custom/AllProductSection/AllProductSection"
+import MinimumHeroComponent from "@/components/custom/Hero/MinimumHero"
+
 
 export default async function ProductsPage() {
     // Simulate a data fetching delay
@@ -5,8 +8,8 @@ export default async function ProductsPage() {
     
     return (
         <div>
-        <h1>Products</h1>
-        <p>This is the products page.</p>
+        <MinimumHeroComponent />
+        <AllProductSection />
         </div>
     );
     }
