@@ -12,7 +12,7 @@ export default function Hero_CTA_Component() {
         className="absolute inset-0 z-[-1] object-cover w-full h-full"
         style={{ aspectRatio: "1440/400", objectFit: "cover" }}
       />
-      <div className="container flex flex-1 flex-col items-center justify-center space-y-8 px-4">
+      <div className="container flex flex-1 flex-col items-center justify-center space-y-8 px-4 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
         <div className="flex flex-1 flex-col items-center space-y-2 text-center">
           <h1 className="text-sm sm:text-lg md:text-xl lg:text-2xl tracking-tighter text-gray-50 dark:text-gray-50">
             Grab these shoes on special prices
