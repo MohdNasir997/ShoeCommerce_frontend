@@ -7,14 +7,14 @@ export default function FooterComponent() {
       <div className="container max-w-7xl grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-sm">
         <div className="grid gap-1">
           <h3 className="font-semibold">Company</h3>
-          <Link href="#" prefetch={false}>
+          <Link href="/about" prefetch={false}>
             About Us
           </Link>
           <Link href="#" prefetch={false}>
             Our Team
           </Link>
-          <Link href="#" prefetch={false}>
-            Careers
+          <Link href="/contact" prefetch={false}>
+            Contact
           </Link>
           <Link href="#" prefetch={false}>
             News
@@ -43,7 +43,7 @@ export default function FooterComponent() {
           <Link href="#" prefetch={false}>
             Community
           </Link>
-          <Link href="#" prefetch={false}>
+          <Link href="/contact" prefetch={false}>
             Support
           </Link>
           <Link href="#" prefetch={false}>
@@ -64,7 +64,7 @@ export default function FooterComponent() {
         </div>
         <div className="grid gap-1">
           <h3 className="font-semibold">Contact</h3>
-          <Link href="#" prefetch={false}>
+          <Link href="/contact" prefetch={false}>
             Support
           </Link>
           <Link href="#" prefetch={false}>

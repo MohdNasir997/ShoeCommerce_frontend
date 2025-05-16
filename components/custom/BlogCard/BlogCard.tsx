@@ -31,7 +31,7 @@ export default function BlogCardComponent({ className }: BlogCardProps) {
             your workflow and conquer your to-do list.
           </p>
         </div>
-        <Link className="inline-flex items-center font-medium text-primary hover:underline" href="#" prefetch={false}>
+        <Link className="inline-flex items-center font-medium text-primary hover:underline" href="/blogs/blog/1" prefetch={false}>
           Read More
           <ChevronRightIcon className="ml-1 w-4 h-4" />
         </Link>

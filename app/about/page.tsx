@@ -1,6 +1,4 @@
 import Image from "next/image";
-
-
 import BlogCardComponent from "@/components/custom/BlogCard/BlogCard";
 import OurStory from "@/components/custom/About/OurStory";
 import OurTeam from "@/components/custom/About/OurTeam";
