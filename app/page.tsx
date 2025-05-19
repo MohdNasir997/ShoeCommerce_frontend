@@ -5,7 +5,9 @@ import FooterComponent from "@/components/custom/Footer/Footer";
 import HeroComponent from "@/components/custom/Hero/Hero";
 import NavbarComponent from "@/components/custom/Navbar/Navbar";
 import Trending from "@/components/custom/Trending/Trending";
+import { Button } from "@/components/ui/button";
 import { Feature } from "@/components/ui/feature-with-advantages";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -23,6 +25,11 @@ export default function Home() {
       <BlogCardComponent className="hover:scale-105 transition-transform duration-200"/>
       <BlogCardComponent className="hover:scale-105 transition-transform duration-200"/>
       <BlogCardComponent className="hover:scale-105 transition-transform duration-200"/>
+    </div>
+    <div className="flex xs:justify-center md:justify-center xs:mb-8 md:mb-4 ">
+      <Button variant={"secondary"} size={"lg"} className="bg-black text-white">
+        <Link href="/blogs" >More blogs</Link>
+      </Button>
     </div>
     </div>
     <FooterComponent />

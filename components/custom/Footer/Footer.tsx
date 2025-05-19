@@ -16,7 +16,7 @@ export default function FooterComponent() {
           <Link href="/contact" prefetch={false}>
             Contact
           </Link>
-          <Link href="#" prefetch={false}>
+          <Link href="/blogs" prefetch={false}>
             News
           </Link>
         </div>
@@ -37,7 +37,7 @@ export default function FooterComponent() {
         </div>
         <div className="grid gap-1">
           <h3 className="font-semibold">Resources</h3>
-          <Link href="#" prefetch={false}>
+          <Link href="/blogs" prefetch={false}>
             Blog
           </Link>
           <Link href="/community" prefetch={false}>

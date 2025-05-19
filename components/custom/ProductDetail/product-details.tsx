@@ -32,7 +32,7 @@ export default function ProductDetails() {
                 <div className="p-1">
                   <Card className="overflow-hidden border-0">
                     <Image
-                      src={`/placeholder.svg?height=600&width=600&text=Product Image ${index + 1}`}
+                      src={`/images/item_${index + 1}.jpg`}
                       alt={`Product image ${index + 1}`}
                       width={600}
                       height={600}
@@ -53,7 +53,7 @@ export default function ProductDetails() {
           {[1, 2, 3, 4, 5].map((_, index) => (
             <div key={index} className="w-16 h-16 border rounded cursor-pointer hover:border-primary">
               <Image
-                src={`/placeholder.svg?height=64&width=64&text=${index + 1}`}
+                src={`/images/item_${index + 1}.jpg`}
                 alt={`Thumbnail ${index + 1}`}
                 width={64}
                 height={64}
@@ -66,7 +66,7 @@ export default function ProductDetails() {
 
       <div className="space-y-6">
         <div>
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Premium Wireless Headphones</h1>
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Premium Shoes</h1>
           <div className="flex items-center gap-4 mt-2">
             <div className="flex">
               {Array(5)

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
-import { ShoppingCart,  ShoppingBag, X } from 'lucide-react';
+import { ShoppingCart,  ShoppingBag, X, Search } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
@@ -56,6 +56,9 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, setProductsList, Pro
             </Link>
             <Link href="#" className="text-white hover:text-gray-300">
               <ShoppingBag className="h-6 w-6 cursor-pointer" onClick={toggleModal} />
+            </Link>
+          <Link href="/products/product/1" className="text-white hover:text-gray-300">
+              <Search className="h-6 w-6" />
             </Link>
           </div>
         </div>
