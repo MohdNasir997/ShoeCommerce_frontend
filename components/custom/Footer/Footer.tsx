@@ -46,7 +46,7 @@ export default function FooterComponent() {
           <Link href="/contact" prefetch={false}>
             Support
           </Link>
-          <Link href="#" prefetch={false}>
+          <Link href="/faq" prefetch={false}>
             FAQs
           </Link>
         </div>

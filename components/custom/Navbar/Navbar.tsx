@@ -1,6 +1,7 @@
 import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { Separator } from "@/components/ui/separator"
 
 export default function NavbarComponent() {
   return (
@@ -17,7 +18,8 @@ export default function NavbarComponent() {
             <MountainIcon className="h-6 w-6" />
             <span className="sr-only">Acme Inc</span>
           </Link>
-          <div className="grid gap-2 py-6">
+          
+          <div className="grid gap-2 py-6 px-6">
             <Link href="/" className="flex w-full items-center py-2 text-lg font-semibold" prefetch={false}>
               Home
             </Link>
