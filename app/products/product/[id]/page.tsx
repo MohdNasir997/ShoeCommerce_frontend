@@ -1,3 +1,4 @@
+import ProductDetails from "@/components/custom/ProductDetail/product-details";
 
 export default async function ProductPage( {  params }:  {  params: { id: string } }) {
     // Simulate a data fetching delay
@@ -6,8 +7,7 @@ export default async function ProductPage( {  params }:  {  params: { id: string
 
     return (
         <div>
-            <h1>Product { id}</h1>
-            <p>This is the product page.</p>
+           <ProductDetails />
         </div>
     );
 }

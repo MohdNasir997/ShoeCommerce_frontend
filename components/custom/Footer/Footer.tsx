@@ -40,7 +40,7 @@ export default function FooterComponent() {
           <Link href="#" prefetch={false}>
             Blog
           </Link>
-          <Link href="#" prefetch={false}>
+          <Link href="/community" prefetch={false}>
             Community
           </Link>
           <Link href="/contact" prefetch={false}>
