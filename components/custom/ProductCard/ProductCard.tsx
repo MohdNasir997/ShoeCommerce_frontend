@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
-import { ShoppingCart,  ShoppingBag, X, Search } from 'lucide-react';
+import { ShoppingCart, X, Search ,Info} from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import CartComponent from '../Cart/Cart';
 
 interface ProductCardProps {
   product: {
@@ -19,6 +20,7 @@ interface ProductCardProps {
 
 const ProductCard: React.FC<ProductCardProps> = ({ product, setProductsList, ProductsList }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isCartOpen, setIsCartOpen] = useState(false)
 
   const toggleModal = () => {
     setIsModalOpen(!isModalOpen);
@@ -27,7 +29,14 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, setProductsList, Pro
   const closeModal = () => {
     setIsModalOpen(false);
   };
+  
+  const toggleCart = () => {
+    setIsCartOpen(!isCartOpen)
+  }
 
+  const closeCart = () => {
+    setIsCartOpen(false)
+  }
   return (
     <>
       <Card
@@ -52,10 +61,10 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, setProductsList, Pro
           />
           <div className={`absolute inset-0 bg-black ${product.showIcons ? 'opacity-40' : 'opacity-0'} transition-opacity duration-300 flex items-center justify-center space-x-4`}>
             <Link href="#" className="text-white hover:text-gray-300">
-              <ShoppingCart className="h-6 w-6" />
+              <ShoppingCart className="h-6 w-6" onClick={toggleCart} />
             </Link>
             <Link href="#" className="text-white hover:text-gray-300">
-              <ShoppingBag className="h-6 w-6 cursor-pointer" onClick={toggleModal} />
+              <Info className="h-6 w-6 cursor-pointer" onClick={toggleModal} />
             </Link>
           <Link href="/products/product/1" className="text-white hover:text-gray-300">
               <Search className="h-6 w-6" />
@@ -101,9 +110,14 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, setProductsList, Pro
               <button className="bg-black text-white px-4 py-2 rounded">Add to cart</button>
             </div>
             <p className="text-xs mt-2">Categories: Clothing, Men's Clothes, Tops & T-Shirts</p>
-          </div>
+          </div>  
         </div>
+       
       )}
+      {/* Cart */}
+       {isCartOpen && (
+          <CartComponent closeCart={closeCart} />
+        )}
     </>
   );
 };

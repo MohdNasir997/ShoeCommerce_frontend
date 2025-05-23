@@ -2,6 +2,7 @@ import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { Separator } from "@/components/ui/separator"
+import { Footprints } from "lucide-react"
 
 export default function NavbarComponent() {
   return (
@@ -15,7 +16,7 @@ export default function NavbarComponent() {
         </SheetTrigger>
         <SheetContent side="left">
           <Link href="#" className="mr-6 hidden lg:flex" prefetch={false}>
-            <MountainIcon className="h-6 w-6" />
+            <Footprints className="h-6 w-6" />
             <span className="sr-only">Acme Inc</span>
           </Link>
           
@@ -36,8 +37,8 @@ export default function NavbarComponent() {
         </SheetContent>
       </Sheet>
       <Link href="/" className="mr-6 hidden lg:flex" prefetch={false}>
-        <MountainIcon className="h-6 w-6" />
-        <span className="sr-only">Acme Inc</span>
+        <Footprints className="h-6 w-6" />
+        <span className="sr-only">Shoes Inc</span>
       </Link>
       <nav className="ml-auto hidden lg:flex gap-6">
         <Link
@@ -95,21 +96,4 @@ function MenuIcon(props :any) {
 }
 
 
-function MountainIcon(props : any) {
-  return (
-    <svg
-      {...props}
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
-    </svg>
-  )
-}
+
