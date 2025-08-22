@@ -12,7 +12,9 @@ import Link from "next/link";
 export default function Home() {
   return (
    <div>
+    <div className="">
     <NavbarComponent/>
+    </div>
     <HeroComponent />
     <Feature />
     <CTA_Two_Images />
