@@ -7,7 +7,7 @@ import Link from "next/link";
 export default function ContactInfoComponent() {
 
     return (
-        <Card>
+        <Card className="">
           <CardHeader>
             <h3 className="text-2xl font-bold">Contact Details</h3>
           </CardHeader>
